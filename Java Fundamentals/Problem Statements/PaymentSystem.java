@@ -8,7 +8,7 @@ interface Card
     void payUsingCard(double amount);
 }
 
-class PaymentService implements UPI, Card 
+class PaymentService implements UPI, Card
 {
 
     @Override 
