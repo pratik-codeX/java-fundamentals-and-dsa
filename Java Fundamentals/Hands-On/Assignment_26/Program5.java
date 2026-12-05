@@ -34,7 +34,6 @@ public class Program5
     {
         Logic obj = new Logic();
 
-        
         obj.Display(2,8);
     }
 }
